@@ -13,20 +13,20 @@ const chart1Data = [
 { label: "Song", value: 83375 },
 { label: "Liao", value: 341 },
 { label: "Jin", value: 799 },
-{ label: "Yuan", value: 25328 },
-{ label: "Ming", value: 226195 },
-{ label: "Qing", value: 240185 },
+{ label: "Yuan", value: 25332 },
+{ label: "Ming", value: 226384 },
+{ label: "Qing", value: 240359 },
 { label: "Minguo", value: 4686 }
 ];// Chart 1 Data 
 const chart2Data = [
-{ label: "Number of Persons 人數", value: 664708 },
-{ label: "Social Associations 社會關係", value: 190242 },
-{ label: "Biographical Addresses 地址", value: 464441 },
-{ label: "Alternate Names 別名", value: 209720 },
-{ label: "Kin Relationships 親屬關係", value: 565891 },
-{ label: "Entry into Office 入仕", value: 266249 },
-{ label: "Office Postings 任官", value: 593125 },
-{ label: "Social Distinction 社會區分", value: 74418 },
+{ label: "Number of Persons 人數", value: 665075 },
+{ label: "Social Associations 社會關係", value: 190286 },
+{ label: "Biographical Addresses 地址", value: 464829 },
+{ label: "Alternate Names 別名", value: 209860 },
+{ label: "Kin Relationships 親屬關係", value: 566131 },
+{ label: "Entry into Office 入仕", value: 266448 },
+{ label: "Office Postings 任官", value: 593237 },
+{ label: "Social Distinction 社會區分", value: 74663 },
 { label: "Texts 著作", value: 62437 }
 ];// Chart 2 Data
 const chart4Data = [
@@ -45,17 +45,21 @@ const chart4Data = [
 { label: "Jin", gender: "女", value: 55 },
 { label: "Yuan", gender: "nan", value: 75 },
 { label: "Yuan", gender: "女", value: 899 },
-{ label: "Yuan", gender: "男", value: 24354 },
-{ label: "Ming", gender: "女", value: 36846 },
-{ label: "Ming", gender: "男", value: 185157 },
+{ label: "Yuan", gender: "男", value: 24358 },
+{ label: "Ming", gender: "女", value: 36852 },
+{ label: "Ming", gender: "男", value: 185340 },
 { label: "Ming", gender: "nan", value: 4192 },
-{ label: "Qing", gender: "男", value: 215569 },
+{ label: "Qing", gender: "男", value: 215714 },
 { label: "Qing", gender: "nan", value: 14397 },
-{ label: "Qing", gender: "女", value: 10219 },
+{ label: "Qing", gender: "女", value: 10248 },
 { label: "Minguo", gender: "女", value: 22 },
 { label: "Minguo", gender: "nan", value: 459 },
 { label: "Minguo", gender: "男", value: 4205 }
 ];//Chart 4 Data
+
+
+
+
 
 
 
