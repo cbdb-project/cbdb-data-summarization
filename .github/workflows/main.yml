@@ -8,10 +8,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.CDS_TOKEN_FOR_GIT_ACTION }}
 
       - name: Setup Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v7
         with:
           python-version: 3.11
 
@@ -19,20 +21,15 @@ jobs:
         run: |
           pip install jupyter nbconvert
           pip install pandas
-      
+
       - name: Run notebooks
         run: |
           jupyter nbconvert --to notebook --execute *.ipynb
 
-      - name: Commit changes
-        uses: stefanzweifel/git-auto-commit-action@v4.1.0
+      # Commit and push changes to tracked files only (generated csv/json/js/svg).
+      - name: Commit and push changes
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          github_token: ${{ secrets.CDS_TOKEN_FOR_GIT_ACTION }}
-          file_pattern: '--update'  
           commit_message: 'Update generated files'
-
-      - name: Push changes
-        uses: ad-m/github-push-action@master
-        with:
-            github_token: ${{ secrets.CDS_TOKEN_FOR_GIT_ACTION }}
-            branch: main
+          add_options: '--update'
+          status_options: '--untracked-files=no'

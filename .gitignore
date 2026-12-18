@@ -1,3 +1,4 @@
 *.db
 /cbdb_sqlite/
-.claude/
+.claude/*.nbconvert.ipynb
+__pycache__/
