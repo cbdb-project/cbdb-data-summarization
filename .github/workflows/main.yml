@@ -6,11 +6,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
-        with:
-          token: ${{ secrets.CDS_TOKEN_FOR_GIT_ACTION }}
 
       - name: Setup Python
         uses: actions/setup-python@v7
