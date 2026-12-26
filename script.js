@@ -10,24 +10,24 @@ const chart3Data = [
 const chart1Data = [
 { label: "Tang", value: 56783 },
 { label: "5 Dynasties", value: 2589 },
-{ label: "Song", value: 83361 },
+{ label: "Song", value: 83363 },
 { label: "Liao", value: 341 },
 { label: "Jin", value: 797 },
 { label: "Yuan", value: 25330 },
-{ label: "Ming", value: 226309 },
-{ label: "Qing", value: 240562 },
+{ label: "Ming", value: 226410 },
+{ label: "Qing", value: 240856 },
 { label: "Minguo", value: 4683 }
 ];// Chart 1 Data 
 const chart2Data = [
-{ label: "Number of Persons 人數", value: 664304 },
-{ label: "Social Associations 社會關係", value: 190572 },
-{ label: "Biographical Addresses 地址", value: 465217 },
-{ label: "Alternate Names 別名", value: 210229 },
-{ label: "Kin Relationships 親屬關係", value: 566872 },
-{ label: "Entry into Office 入仕", value: 266578 },
-{ label: "Office Postings 任官", value: 593339 },
-{ label: "Social Distinction 社會區分", value: 75230 },
-{ label: "Texts 著作", value: 62532 }
+{ label: "Number of Persons 人數", value: 664705 },
+{ label: "Social Associations 社會關係", value: 190640 },
+{ label: "Biographical Addresses 地址", value: 465662 },
+{ label: "Alternate Names 別名", value: 210368 },
+{ label: "Kin Relationships 親屬關係", value: 567430 },
+{ label: "Entry into Office 入仕", value: 266660 },
+{ label: "Office Postings 任官", value: 593489 },
+{ label: "Social Distinction 社會區分", value: 75493 },
+{ label: "Texts 著作", value: 62536 }
 ];// Chart 2 Data
 const chart4Data = [
 { label: "Tang", gender: "女", value: 4538 },
@@ -37,7 +37,7 @@ const chart4Data = [
 { label: "5 Dynasties", gender: "男", value: 2434 },
 { label: "5 Dynasties", gender: "女", value: 146 },
 { label: "Song", gender: "女", value: 5048 },
-{ label: "Song", gender: "男", value: 78153 },
+{ label: "Song", gender: "男", value: 78155 },
 { label: "Song", gender: "nan", value: 160 },
 { label: "Liao", gender: "男", value: 256 },
 { label: "Liao", gender: "女", value: 85 },
@@ -46,12 +46,12 @@ const chart4Data = [
 { label: "Yuan", gender: "nan", value: 75 },
 { label: "Yuan", gender: "女", value: 899 },
 { label: "Yuan", gender: "男", value: 24356 },
-{ label: "Ming", gender: "女", value: 36857 },
-{ label: "Ming", gender: "男", value: 185266 },
+{ label: "Ming", gender: "女", value: 36874 },
+{ label: "Ming", gender: "男", value: 185350 },
 { label: "Ming", gender: "nan", value: 4186 },
-{ label: "Qing", gender: "男", value: 215842 },
+{ label: "Qing", gender: "男", value: 216037 },
 { label: "Qing", gender: "nan", value: 14397 },
-{ label: "Qing", gender: "女", value: 10323 },
+{ label: "Qing", gender: "女", value: 10422 },
 { label: "Minguo", gender: "女", value: 22 },
 { label: "Minguo", gender: "nan", value: 459 },
 { label: "Minguo", gender: "男", value: 4202 }
